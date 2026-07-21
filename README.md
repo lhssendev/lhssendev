@@ -137,7 +137,7 @@ I am particularly interested in building security tools that transform raw infra
 
 ## Featured Project
 
-### 🔍 [Cloud Attack Surface Detector](https://github.com/lhssendev/cloud-attack-surface-detector)
+###  [Cloud Attack Surface Detector](https://github.com/lhssendev/cloud-attack-surface-detector)
 
 > A hybrid security scanner that combines external reconnaissance with internal cloud infrastructure auditing.
 
